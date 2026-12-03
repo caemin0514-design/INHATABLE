@@ -1,0 +1,6 @@
+{
+  "name": "InhaTable",
+  "description": "인하공전 공강 맞춤 식당 선예약·QR 체크인·실시간 대기열 호출 모바일 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
